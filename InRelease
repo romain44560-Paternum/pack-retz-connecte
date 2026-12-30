@@ -1,0 +1,27 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Retz Connecte
+Label: Pack Retz Connecte
+Suite: stable
+Architectures: all amd64 arm64
+Date: Wed, 30 Dec 2026 18:19:36 GMT
+SHA256:
+ 61d7fb1c14bbae3d67c3b70a9d0c837dbdee7270ba96fff4d781a14c4458a445 2331 Packages
+ 54b114125942227423692955e7ef01daf9c25b448dfbb342bbd58c5aeaa7f044 1138 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEG529RYWbh4qQclKB0lNw3f8RejEFAms1SzgACgkQ0lNw3f8R
+ejH7kQ//YlRQUctdMItVTLNsZBTUjeKfOQP94Jy5L3apumWsX5P1htpdipgu7Lqo
+vNZdYHwiBbwKJtwq65Vdu01iCBC6IBWa/ByhQbfGTKE2M9iqV2ThYofrU0A7fc3t
+IuBsLR2ubCdcV+uUmNoLfWzl1Ydk7QBm0QHusUzTSrrek0opib0fKWTMH7Df3msH
+/ByxTNmcEondwEZu1KJBZXwiTZP6ZQt5mK0dTGLKibDgnG/aUdx/1GHA5NfIhDH6
+s2pgeYT+mQlY/Z2TDZGhoNso/JpIemMkI5yNklzNoGlXMJiw55/Sy0Gv0qK1h/BL
+V99mqA8AC74eYLI2M14jnu65kk9KE33DswX2MMr3WML+7/Tq2eqh10DY4hnbWb2e
+RrXJUOHcSTSbcJev1NvDvgXzXyXA7qvvZN21cJ1z0uK5GiBOs8PvTGb/h/6PTeyo
+/xXABzX36jscz2LUtNm7tqWTYFDamm5VJKDfRROvBXtTrpZ3lXPnXGcyWFksBtKq
+Dm4+ArS1+phDWaKb9rukcrc+npNrVtPYW3ws0rnX8+//1WwYC2CwQqhDRhC8tuAm
+iqLXj3NEg8n9J5B2ugx72SxED9ttgCmiuntV/LjfbF7oQiN/kThC+Qs2PleSoDO3
++Agcyr10+E36Tqim+1lIISqCBmcmxTD5zy1+8AW+Ne0Kry+vN7E=
+=Sc3Z
+-----END PGP SIGNATURE-----

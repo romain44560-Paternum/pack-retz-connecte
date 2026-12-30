@@ -1,0 +1,62 @@
+Package: mes-mots-de-passe
+Version: 1.7
+Architecture: all
+Maintainer: Retz Connecté <noreply@localhost>
+Depends: python3 (>= 3.11), python3-tk, python3-cryptography (>= 38), python3-gi, gir1.2-secret-1, gir1.2-gtk-3.0
+Filename: ./mes-mots-de-passe_1.7.deb
+Size: 44612
+MD5sum: 4dc7a04284c0307a1305f2c82cefbb43
+SHA1: 4f2ff34a9ffc02027ff4b1109ed25912dac694da
+SHA256: aea1684242512ec19f6aaaa535749f0e65f48954956c7a5eb2dfd7ae5c4ff1c8
+Section: utils
+Priority: optional
+Description: Sauvegarde et remise en place des mots de passe des navigateurs
+ Coffre chiffre avec deux acces : depanneur et cliente. Sans Internet.
+
+Package: navigateur-facile
+Version: 1.7
+Architecture: all
+Maintainer: Retz Connecté <noreply@localhost>
+Depends: python3, zenity, firefox | firefox-esr
+Filename: ./navigateur-facile_1.7.deb
+Size: 19706
+MD5sum: c4d6acc98e9a9d6e00c1c15392ae7ef3
+SHA1: e6983bd50c5b509198a9e287d09e81d7d4c2e5b9
+SHA256: 935c2a732fe6abe5998a8e2a2e59b5a049c430ef81725d04e34436f6d1770bab
+Section: web
+Priority: optional
+Description: Facade simple pour Firefox
+ Onglets en haut, telechargements a gauche, raccourcis a droite,
+ et une question avant de changer un mot de passe.
+
+Package: pack-retz-connecte
+Version: 1.0
+Architecture: all
+Maintainer: Retz Connecté <noreply@localhost>
+Depends: unattended-upgrades, ca-certificates
+Filename: ./pack-retz-connecte_1.0.deb
+Size: 2312
+MD5sum: f2a5c2bd9246ed8d1ffdf56a46452b7a
+SHA1: e48f8005f37a8f357668b47c717383f74454a140
+SHA256: 49a42f938d3489d3e698bf3b78aaeb5f77614226b7ce83c2c140085e292c57e7
+Section: admin
+Priority: optional
+Description: Mises a jour automatiques des logiciels Retz Connecte
+ Ajoute le depot signe des logiciels Retz Connecte aux mises a jour d'Ubuntu.
+
+Package: scanner-facile
+Version: 1.6
+Architecture: all
+Maintainer: Retz Connecté <noreply@localhost>
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, python3-pil (>= 9.1), sane-utils, xdg-utils
+Recommends: sane-airscan, ipp-usb
+Filename: ./scanner-facile_1.6.deb
+Size: 18654
+MD5sum: 6b26637f3c9ada3acbf204496b408eef
+SHA1: ee200e372340d5e69b918965360d8636f13c0eb7
+SHA256: e1edfa5648483e116eec7f269e5627dc732f13bddcd41e99d3d74c58d9839d36
+Section: graphics
+Priority: optional
+Description: Scanner une feuille, en plus simple
+ Un gros bouton, un ecran par etape, et le document est range tout seul.
+
