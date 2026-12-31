@@ -1,13 +1,13 @@
 Package: mes-mots-de-passe
-Version: 1.7
+Version: 1.8
 Architecture: all
 Maintainer: Retz Connecté <noreply@localhost>
 Depends: python3 (>= 3.11), python3-tk, python3-cryptography (>= 38), python3-gi, gir1.2-secret-1, gir1.2-gtk-3.0
-Filename: ./mes-mots-de-passe_1.7.deb
-Size: 44612
-MD5sum: 4dc7a04284c0307a1305f2c82cefbb43
-SHA1: 4f2ff34a9ffc02027ff4b1109ed25912dac694da
-SHA256: aea1684242512ec19f6aaaa535749f0e65f48954956c7a5eb2dfd7ae5c4ff1c8
+Filename: ./mes-mots-de-passe_1.8.deb
+Size: 44610
+MD5sum: 4fb2dd722ff9405f3b9ce82f8b4d158e
+SHA1: 129108462ad57da7c7cdc6e7136f355efc7cb3f7
+SHA256: 739c8eb5f4da34dbb06a1517881e54afb57b3cf63537a7f36f969ac18142893f
 Section: utils
 Priority: optional
 Description: Sauvegarde et remise en place des mots de passe des navigateurs
